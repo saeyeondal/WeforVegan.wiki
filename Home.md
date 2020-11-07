@@ -1,3 +1,3 @@
 Welcome to the WeforVegan wiki!
 
-### [server api](https://github.com/saeyeondal/WeforVegan/wiki/server-api)
+### [Hailie](https://github.com/DeveloperHailie) : [server api](https://github.com/saeyeondal/WeforVegan/wiki/server-api)
