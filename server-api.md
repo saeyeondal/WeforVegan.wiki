@@ -142,8 +142,9 @@ POST | /qna | 문의하기 글 등록
 메소드 | 경로 | 설명
 ---- | ---- | ----
 GET | /heart/index | 레시피 인덱스로 좋아요 여부 조회하기
-1. request header  
-```{"rp_idx":20}```
+1. URL parameter  
+```rp_idx=20```  
+
 2. response  
 * success 1 : 해당 레시피를 사용자가 좋아요 누른 경우  
 ```{"isLike":true}``` 
